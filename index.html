@@ -1,0 +1,264 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Corpo */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  color: #f1f5f9;
+  line-height: 1.6;
+}
+
+/* Cabeçalho */
+header {
+  background: rgba(30, 41, 59, 0.9);
+  backdrop-filter: blur(10px);
+  padding: 20px 0;
+  position: sticky;
+  top: 0;
+  border-bottom: 1px solid rgba(56, 189, 248, 0.2);
+  z-index: 1000;
+}
+
+header h1 {
+  text-align: center;
+  font-size: 2.2rem;
+  color: #38bdf8;
+  letter-spacing: 1px;
+}
+
+/* Navegação */
+nav {
+  text-align: center;
+  margin-top: 10px;
+}
+
+nav a {
+  color: #f1f5f9;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: 500;
+  transition: 0.3s;
+  position: relative;
+}
+
+nav a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 0%;
+  height: 2px;
+  background: #38bdf8;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #38bdf8;
+}
+
+nav a:hover::after {
+  width: 100%;
+}
+
+/* Seções */
+section {
+  padding: 60px 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+/* Cards */
+.card {
+  background: rgba(30, 41, 59, 0.7);
+  border: 1px solid rgba(56, 189, 248, 0.15);
+  border-radius: 16px;
+  padding: 25px;
+  margin-bottom: 25px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+  transition: 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(56, 189, 248, 0.4);
+}
+
+/* Títulos */
+h2 {
+  color: #38bdf8;
+  margin-bottom: 15px;
+  font-size: 1.8rem;
+}
+
+/* Texto destaque */
+.highlight {
+  color: #38bdf8;
+  font-weight: bold;
+}
+
+/* Lista de conquistas */
+ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+ul li {
+  background: rgba(56, 189, 248, 0.08);
+  margin: 10px 0;
+  padding: 10px 15px;
+  border-left: 4px solid #38bdf8;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+ul li:hover {
+  background: rgba(56, 189, 248, 0.15);
+  transform: translateX(5px);
+}
+
+/* Contato */
+#contato p {
+  margin: 8px 0;
+}
+
+/* Rodapé */
+footer {
+  text-align: center;
+  padding: 25px;
+  background: #0b1220;
+  border-top: 1px solid rgba(56, 189, 248, 0.2);
+  margin-top: 40px;
+  font-size: 0.9rem;
+  color: #94a3b8;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+  header h1 {
+    font-size: 1.8rem;
+  }
+
+  nav a {
+    display: inline-block;
+    margin: 8px 10px;
+  }
+
+  section {
+    padding: 40px 15px;
+  }
+}<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfólio - Lucas Almeida</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #0f172a;
+      color: #f8fafc;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #1e293b;
+      padding: 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+      color: #38bdf8;
+    }
+
+    nav a {
+      color: #f8fafc;
+      margin: 0 15px;
+      text-decoration: none;
+    }
+
+    section {
+      padding: 40px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .card {
+      background: #1e293b;
+      padding: 20px;
+      border-radius: 10px;
+      margin-bottom: 20px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #1e293b;
+      margin-top: 40px;
+    }
+
+    .highlight {
+      color: #38bdf8;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Lucas Almeida</h1>
+  <nav>
+    <a href="#sobre">Sobre Mim</a>
+    <a href="#projetos">Projetos</a>
+    <a href="#contato">Contato</a>
+  </nav>
+</header>
+
+<section id="sobre">
+  <div class="card">
+    <h2>Sobre Mim</h2>
+    <p>
+      Olá! Eu sou <span class="highlight">Lucas Almeida</span>, um jogador de futebol profissional brasileiro.
+      Atuo como atacante e sou conhecido pela minha velocidade, dribles rápidos e precisão nas finalizações.
+    </p>
+    <p>
+      Comecei minha carreira nas categorias de base do <strong>Clube Atlético Aurora</strong> e atualmente jogo na primeira divisão,
+      sonhando em chegar à seleção brasileira e disputar uma Copa do Mundo.
+    </p>
+  </div>
+</section>
+
+<section id="projetos">
+  <div class="card">
+    <h2>Projetos e Conquistas</h2>
+    <ul>
+      <li>?? Campeão da Copa Nacional Sub-20</li>
+      <li>? Artilheiro do Campeonato Estadual 2025</li>
+      <li>?? Melhor Jogador Jovem da Temporada</li>
+      <li>?? Mais de 30 gols em uma temporada profissional</li>
+    </ul>
+  </div>
+</section>
+
+<section id="contato">
+  <div class="card">
+    <h2>Contato</h2>
+    <p>Quer entrar em contato comigo para parcerias ou oportunidades?</p>
+    <p>Email: lucasalmeida@futmail.com</p>
+    <p>Instagram: @lucasalmeida9</p>
+  </div>
+</section>
+
+<footer>
+  <p>&copy; 2026 Lucas Almeida - Todos os direitos reservados</p>
+</footer>
+
+</body>
+</html>
